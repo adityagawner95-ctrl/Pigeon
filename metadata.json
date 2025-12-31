@@ -1,0 +1,8 @@
+{
+  "name": "PigeonAI Supply Chain Nexus",
+  "description": "A cutting-edge, generative AI-powered supply chain management system featuring a holographic mascot and real-time logistics optimization.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
